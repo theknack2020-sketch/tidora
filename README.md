@@ -6,4 +6,4 @@ Privacy Policy, Terms of Use, and Support pages for **Tidora: Swipe Photo Cleane
 - [Terms of Use](https://theknack2020-sketch.github.io/tidora/terms.html)
 - [Support](https://theknack2020-sketch.github.io/tidora/support.html)
 
-Contact: tidora.support@theknack.dev · © 2026 TheKnack
+Contact: support@theknackapps.com · © 2026 TheKnack
